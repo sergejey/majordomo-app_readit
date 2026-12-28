@@ -4,10 +4,10 @@
 <!-- source select -->
 <ul class="nav nav-tabs">
   <li[#if DATA_SOURCE!="readit_urls" && DATA_SOURCE!=""#] [#else#] class="active"[#endif#]>
-   <a href="?data_source=readit_urls">ReadIt URLs</a>
+   <a href="?data_source=readit_urls"><#LANG_APP_READIT_URLS_TAB#></a>
   </li>
   <li[#if DATA_SOURCE!="readit_channels"#] [#else#] class="active"[#endif#]>
-   <a href="?data_source=readit_channels">ReadIt Channels</a>
+   <a href="?data_source=readit_channels"><#LANG_APP_READIT_CHANNELS_TAB#></a>
   </li>
 </ul>
 <!-- / source select -->
